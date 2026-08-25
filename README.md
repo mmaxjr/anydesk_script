@@ -29,3 +29,5 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 
 Backup: C:\AnyDesk_Backup\
+
+<!-- badge test -->
